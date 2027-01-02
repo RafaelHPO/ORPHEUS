@@ -2,11 +2,11 @@
 
 > **From sound to music.** — Transforme o que você ouve em música que você pode tocar.
 
-**Status:** concepção e protótipo inicial de interface | **MVP:** Windows
+**Status:** protótipo de interface com entrada de áudio local | **MVP:** Windows
 
 ## Protótipo de interface para Windows
 
-O projeto C# em [`src/Orpheus.Desktop`](src/Orpheus.Desktop) abre a tela inicial do Orpheus. Nesta primeira versão, os itens de transcrição, piano roll e tablatura são apenas indicações das próximas etapas. A interface ainda não chama o motor Python.
+O projeto C# em [`src/Orpheus.Desktop`](src/Orpheus.Desktop) abre a interface do Orpheus. É possível escolher ou arrastar um arquivo WAV/MP3, ver seu nome e tamanho e reproduzi-lo na própria janela. O arquivo é usado no local original, sem cópia ou envio. Transcrição, piano roll e tablatura ainda são indicações das próximas etapas. A interface ainda não chama o motor Python.
 
 Para compilar com o SDK .NET 10:
 
