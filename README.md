@@ -2,7 +2,25 @@
 
 > **From sound to music.** — Transforme o que você ouve em música que você pode tocar.
 
-**Status:** concepção e pesquisa | **MVP:** Windows
+**Status:** concepção e protótipo inicial de interface | **MVP:** Windows
+
+## Protótipo de interface para Windows
+
+O projeto C# em [`src/Orpheus.Desktop`](src/Orpheus.Desktop) abre a tela inicial do Orpheus. Nesta primeira versão, os itens de transcrição, piano roll e tablatura são apenas indicações das próximas etapas. A interface ainda não chama o motor Python.
+
+Para compilar com o SDK .NET 10:
+
+```powershell
+dotnet build src/Orpheus.Desktop/Orpheus.Desktop.csproj -c Release
+```
+
+Para publicar uma pasta executável para Windows x64:
+
+```powershell
+dotnet publish src/Orpheus.Desktop/Orpheus.Desktop.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:DebugType=None -o publicado/Orpheus
+```
+
+Abra `publicado/Orpheus/Orpheus.exe`. Distribua a pasta inteira, incluindo as bibliotecas geradas ao lado do executável.
 
 ## Visão do produto
 
